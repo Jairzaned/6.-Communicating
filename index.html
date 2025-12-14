@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Communicating - Engineering Management</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .fade-in { animation: fadeIn 0.5s ease-in-out; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-900">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-200">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <span class="font-bold text-xl text-blue-900 flex items-center gap-2">
+                    <i data-lucide="book-open" class="text-blue-600"></i>
+                    Eng. Mgmt
+                </span>
+
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex space-x-6">
+                    <a href="#functions" class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors">Functions</a>
+                    <a href="#process" class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors">Process</a>
+                    <a href="#forms" class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors">Forms</a>
+                    <a href="#barriers" class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors">Barriers</a>
+                    <a href="#techniques" class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors">Techniques</a>
+                    <a href="#mis" class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors">MIS</a>
+                    <a href="#quiz" class="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors">Quiz</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 text-gray-600">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Nav -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-lg">
+            <div class="flex flex-col p-4 space-y-3">
+                <a href="#functions" class="mobile-link text-left py-2 px-4 rounded-lg hover:bg-gray-50 text-gray-700 font-medium">Functions</a>
+                <a href="#process" class="mobile-link text-left py-2 px-4 rounded-lg hover:bg-gray-50 text-gray-700 font-medium">Process</a>
+                <a href="#forms" class="mobile-link text-left py-2 px-4 rounded-lg hover:bg-gray-50 text-gray-700 font-medium">Forms</a>
+                <a href="#barriers" class="mobile-link text-left py-2 px-4 rounded-lg hover:bg-gray-50 text-gray-700 font-medium">Barriers</a>
+                <a href="#techniques" class="mobile-link text-left py-2 px-4 rounded-lg hover:bg-gray-50 text-gray-700 font-medium">Techniques</a>
+                <a href="#mis" class="mobile-link text-left py-2 px-4 rounded-lg hover:bg-gray-50 text-gray-700 font-medium">MIS</a>
+                <a href="#quiz" class="mobile-link text-left py-2 px-4 rounded-lg hover:bg-gray-50 text-gray-700 font-medium">Quiz</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <div class="relative bg-gradient-to-r from-blue-900 to-indigo-800 text-white py-20 px-6 overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+            <div class="absolute right-0 top-0 transform translate-x-1/4 -translate-y-1/4 w-96 h-96 bg-white rounded-full"></div>
+            <div class="absolute left-0 bottom-0 transform -translate-x-1/4 translate-y-1/4 w-64 h-64 bg-white rounded-full"></div>
+        </div>
+        <div class="max-w-6xl mx-auto relative z-10">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Communicating</h1>
+            <h2 class="text-xl md:text-2xl text-blue-200 mb-8">Engineering Management</h2>
+            <div class="bg-white/10 backdrop-blur-md p-6 rounded-lg border-l-4 border-yellow-400 max-w-2xl">
+                <p className="text-lg italic mb-2">"A process of sharing information through symbols, including words and message."</p>
+                <p className="text-sm font-semibold opacity-75">— Morris Philip Wolf & Shirley Kuiper</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Functions Grid -->
+    <div class="py-16 bg-gray-50 px-4" id="functions">
+        <div class="max-w-6xl mx-auto">
+            <h2 className="text-3xl font-bold text-center text-gray-800 mb-12">Functions of Communication</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Information -->
+                <div class="bg-blue-100 text-blue-800 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-white/50">
+                    <h3 className="text-xl font-bold mb-3">Information Function</h3>
+                    <p className="opacity-90 leading-relaxed">Provided for decision-making at various work levels in the organization.</p>
+                </div>
+                <!-- Motivation -->
+                <div class="bg-green-100 text-green-800 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-white/50">
+                    <h3 className="text-xl font-bold mb-3">Motivation Function</h3>
+                    <p className="opacity-90 leading-relaxed">Used to motivate employees to commit themselves to the organization's objectives.</p>
+                </div>
+                <!-- Control -->
+                <div class="bg-purple-100 text-purple-800 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-white/50">
+                    <h3 className="text-xl font-bold mb-3">Control Function</h3>
+                    <p className="opacity-90 leading-relaxed">Reports, policies, and plans define roles, clarify duties, authorities, and responsibilities.</p>
+                </div>
+                <!-- Emotive -->
+                <div class="bg-orange-100 text-orange-800 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-white/50">
+                    <h3 className="text-xl font-bold mb-3">Emotive Function</h3>
+                    <p className="opacity-90 leading-relaxed">Allows expression of feelings. When repressed, employees are affected by anxiety, impacting performance.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Process Flow -->
+    <div class="py-16 bg-white px-4" id="process">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 className="text-3xl font-bold text-gray-800 flex items-center justify-center gap-2">
+                    <i data-lucide="activity" class="w-8 h-8 text-blue-600"></i>
+                    The Communication Process
+                </h2>
+                <p className="text-gray-600 mt-2">Click on any step in the cycle to understand its role.</p>
+            </div>
+
+            <!-- Visual Diagram Container -->
+            <div id="process-buttons" class="flex flex-wrap justify-center items-center gap-4 mb-10 relative">
+                <!-- Buttons injected by JS -->
+            </div>
+
+            <!-- Definition Card -->
+            <div id="process-content" class="max-w-2xl mx-auto bg-gradient-to-br from-gray-50 to-blue-50 p-8 rounded-2xl border border-blue-100 shadow-sm text-center transition-all duration-300">
+                <h3 id="process-title" class="text-2xl font-bold text-blue-900 mb-3">Sender</h3>
+                <p id="process-desc" class="text-lg text-gray-700 leading-relaxed">The person delivering the message to a recipient.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Forms Section -->
+    <div class="py-16 bg-white px-4" id="forms">
+        <div class="max-w-4xl mx-auto">
+            <h2 className="text-3xl font-bold text-center text-gray-800 mb-8">Forms of Communication</h2>
+            
+            <div class="flex justify-center mb-8">
+                <div class="bg-gray-100 p-1 rounded-lg inline-flex">
+                    <button id="tab-verbal" onclick="switchTab('verbal')" class="px-6 py-2 rounded-md text-sm font-bold transition-all bg-white text-blue-600 shadow-sm">
+                        Verbal
+                    </button>
+                    <button id="tab-nonverbal" onclick="switchTab('nonverbal')" class="px-6 py-2 rounded-md text-sm font-bold transition-all text-gray-500 hover:text-gray-700">
+                        Non-Verbal
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white border rounded-2xl p-8 min-h-[300px] shadow-sm">
+                <!-- Verbal Content -->
+                <div id="content-verbal" class="grid md:grid-cols-2 gap-8 fade-in">
+                    <div class="space-y-3">
+                        <div class="flex items-center gap-2 text-blue-600">
+                            <i data-lucide="mic"></i>
+                            <h3 class="text-xl font-bold">Oral Communication</h3>
+                        </div>
+                        <ul class="space-y-2">
+                            <li class="flex items-start gap-2 text-gray-600"><span class="mt-1.5 w-1.5 h-1.5 bg-blue-400 rounded-full flex-shrink-0"></span>Hearing words of the sender</li>
+                            <li class="flex items-start gap-2 text-gray-600"><span class="mt-1.5 w-1.5 h-1.5 bg-blue-400 rounded-full flex-shrink-0"></span>Seeing body movement</li>
+                        </ul>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center gap-2 text-blue-600">
+                            <i data-lucide="file-text"></i>
+                            <h3 class="text-xl font-bold">Written Communication</h3>
+                        </div>
+                        <ul class="space-y-2">
+                            <li class="flex items-start gap-2 text-gray-600"><span class="mt-1.5 w-1.5 h-1.5 bg-blue-400 rounded-full flex-shrink-0"></span>Communicating through the written word</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Non-Verbal Content -->
+                <div id="content-nonverbal" class="space-y-6 hidden fade-in">
+                    <div class="flex items-center gap-2 text-purple-600">
+                        <i data-lucide="user"></i>
+                        <h3 class="text-xl font-bold">Non-Verbal Communication</h3>
+                    </div>
+                    <p class="text-gray-600 italic">"Conveying messages without words..."</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="bg-purple-50 p-4 rounded-lg text-center text-purple-800 font-medium">Body language</div>
+                        <div class="bg-purple-50 p-4 rounded-lg text-center text-purple-800 font-medium">Use of time & space</div>
+                        <div class="bg-purple-50 p-4 rounded-lg text-center text-purple-800 font-medium">Touch & Clothing</div>
+                        <div class="bg-purple-50 p-4 rounded-lg text-center text-purple-800 font-medium">Appearance & Aesthetics</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Barriers Section -->
+    <div class="py-16 bg-slate-900 text-white px-4" id="barriers">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Left: Barriers -->
+                <div>
+                    <h2 class="text-3xl font-bold mb-8 flex items-center gap-2">
+                        <i data-lucide="shield-alert" class="text-red-400"></i>
+                        Barriers to Communication
+                    </h2>
+                    <div class="space-y-4">
+                        <div class="bg-slate-800 p-5 rounded-lg border-l-4 border-red-500 hover:bg-slate-750 transition-colors">
+                            <h3 class="font-bold text-lg text-red-100 mb-1">Personal Barriers</h3>
+                            <p class="text-slate-300 text-sm">Hindrances arising from the communicator's characteristics as a person.</p>
+                        </div>
+                        <div class="bg-slate-800 p-5 rounded-lg border-l-4 border-red-500 hover:bg-slate-750 transition-colors">
+                            <h3 class="font-bold text-lg text-red-100 mb-1">Physical Barriers</h3>
+                            <p class="text-slate-300 text-sm">Interference occurring in the environment where communication is undertaken.</p>
+                        </div>
+                        <div class="bg-slate-800 p-5 rounded-lg border-l-4 border-red-500 hover:bg-slate-750 transition-colors">
+                            <h3 class="font-bold text-lg text-red-100 mb-1">Semantic Barriers</h3>
+                            <p class="text-slate-300 text-sm">Study of meaning in symbols. Interference when a message is misunderstood even if received exactly as transmitted.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Solutions -->
+                <div>
+                    <h2 class="text-3xl font-bold mb-8 flex items-center gap-2">
+                        <i data-lucide="check-circle" class="text-green-400"></i>
+                        Overcoming Barriers
+                    </h2>
+                    <div class="grid gap-4">
+                        <div class="flex items-center gap-4 bg-slate-800/50 p-4 rounded-lg border border-slate-700">
+                            <div class="bg-green-500/20 text-green-400 w-8 h-8 rounded-full flex items-center justify-center font-bold flex-shrink-0">1</div>
+                            <p class="text-slate-200">Use feedback to facilitate understanding.</p>
+                        </div>
+                        <div class="flex items-center gap-4 bg-slate-800/50 p-4 rounded-lg border border-slate-700">
+                            <div class="bg-green-500/20 text-green-400 w-8 h-8 rounded-full flex items-center justify-center font-bold flex-shrink-0">2</div>
+                            <p class="text-slate-200">Use multiple channels to enhance accuracy.</p>
+                        </div>
+                        <div class="flex items-center gap-4 bg-slate-800/50 p-4 rounded-lg border border-slate-700">
+                            <div class="bg-green-500/20 text-green-400 w-8 h-8 rounded-full flex items-center justify-center font-bold flex-shrink-0">3</div>
+                            <p class="text-slate-200">Repeat messages to ensure proper reception.</p>
+                        </div>
+                        <div class="flex items-center gap-4 bg-slate-800/50 p-4 rounded-lg border border-slate-700">
+                            <div class="bg-green-500/20 text-green-400 w-8 h-8 rounded-full flex items-center justify-center font-bold flex-shrink-0">4</div>
+                            <p class="text-slate-200">Use simplified language to eliminate confusion.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Techniques -->
+    <div class="py-16 bg-white px-4" id="techniques">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-4">Organizational Techniques</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">How information flows determines the health of an organization.</p>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Downward -->
+                <div class="relative rounded-2xl overflow-hidden border-2 bg-indigo-50 border-indigo-200 bg-opacity-30 p-6">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900">Downward</h3>
+                            <p class="text-xs font-semibold uppercase tracking-wide opacity-60 mt-1">Higher to Lower</p>
+                        </div>
+                        <div class="p-2 bg-white rounded-lg shadow-sm">
+                            <i data-lucide="arrow-down" class="text-gray-700"></i>
+                        </div>
+                    </div>
+                    <ul class="space-y-2 mt-4 text-sm text-gray-700">
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1 h-1 bg-gray-400 rounded-full flex-shrink-0"></span>Give instructions</li>
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1 h-1 bg-gray-400 rounded-full flex-shrink-0"></span>Provide policy info</li>
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1 h-1 bg-gray-400 rounded-full flex-shrink-0"></span>Give performance feedback</li>
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1 h-1 bg-gray-400 rounded-full flex-shrink-0"></span>Indoctrinate/Motivate</li>
+                    </ul>
+                </div>
+
+                <!-- Upward -->
+                <div class="relative rounded-2xl overflow-hidden border-2 bg-emerald-50 border-emerald-200 bg-opacity-30 p-6">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900">Upward</h3>
+                            <p class="text-xs font-semibold uppercase tracking-wide opacity-60 mt-1">Lower to Higher</p>
+                        </div>
+                        <div class="p-2 bg-white rounded-lg shadow-sm">
+                            <i data-lucide="arrow-up" class="text-gray-700"></i>
+                        </div>
+                    </div>
+                    <ul class="space-y-2 mt-4 text-sm text-gray-700">
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1 h-1 bg-gray-400 rounded-full flex-shrink-0"></span>Grievance procedures</li>
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1 h-1 bg-gray-400 rounded-full flex-shrink-0"></span>Attitude surveys</li>
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1 h-1 bg-gray-400 rounded-full flex-shrink-0"></span>Suggestion systems</li>
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1 h-1 bg-gray-400 rounded-full flex-shrink-0"></span>Open-Door policy</li>
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1 h-1 bg-gray-400 rounded-full flex-shrink-0"></span>Exit interviews</li>
+                    </ul>
+                </div>
+
+                <!-- Horizontal -->
+                <div class="relative rounded-2xl overflow-hidden border-2 bg-amber-50 border-amber-200 bg-opacity-30 p-6">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900">Horizontal</h3>
+                            <p class="text-xs font-semibold uppercase tracking-wide opacity-60 mt-1">Same Level</p>
+                        </div>
+                        <div class="p-2 bg-white rounded-lg shadow-sm">
+                            <i data-lucide="arrow-right" class="text-gray-700"></i>
+                        </div>
+                    </div>
+                    <ul class="space-y-2 mt-4 text-sm text-gray-700">
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1 h-1 bg-gray-400 rounded-full flex-shrink-0"></span>Coordinate activities</li>
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1 h-1 bg-gray-400 rounded-full flex-shrink-0"></span>Pass info about activities</li>
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1 h-1 bg-gray-400 rounded-full flex-shrink-0"></span>Task forces</li>
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1 h-1 bg-gray-400 rounded-full flex-shrink-0"></span>Conferences</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MIS Section -->
+    <div class="py-16 bg-blue-50 px-4" id="mis">
+        <div class="max-w-5xl mx-auto">
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden">
+                <div class="bg-blue-600 p-8 text-white flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div>
+                        <h2 class="text-3xl font-bold mb-2">Management Information System</h2>
+                        <p class="text-blue-100 italic max-w-lg">
+                            "An organized method of providing past, present, and projected information on internal operations and external intelligence for use in decision-making."
+                        </p>
+                        <p class="text-xs mt-2 text-blue-200">- Boone & Kurtz</p>
+                    </div>
+                    <i data-lucide="database" class="w-24 h-24 text-blue-400 opacity-50"></i>
+                </div>
+                
+                <div class="p-8">
+                    <h3 class="text-lg font-bold text-gray-800 mb-6 uppercase tracking-wider text-center">Core Purposes</h3>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="flex gap-4 p-4 rounded-lg bg-gray-50 border border-gray-100 hover:border-blue-200 transition-colors">
+                            <div class="text-4xl font-black text-blue-100 leading-none select-none">1</div>
+                            <p class="text-gray-700 font-medium pt-2">Provide basis for analysis of early warning signals (external/internal).</p>
+                        </div>
+                        <div class="flex gap-4 p-4 rounded-lg bg-gray-50 border border-gray-100 hover:border-blue-200 transition-colors">
+                            <div class="text-4xl font-black text-blue-100 leading-none select-none">2</div>
+                            <p class="text-gray-700 font-medium pt-2">Automate routine clerical operations (payroll, inventory).</p>
+                        </div>
+                        <div class="flex gap-4 p-4 rounded-lg bg-gray-50 border border-gray-100 hover:border-blue-200 transition-colors">
+                            <div class="text-4xl font-black text-blue-100 leading-none select-none">3</div>
+                            <p class="text-gray-700 font-medium pt-2">Assist managers in routine decisions (scheduling, ordering).</p>
+                        </div>
+                        <div class="flex gap-4 p-4 rounded-lg bg-gray-50 border border-gray-100 hover:border-blue-200 transition-colors">
+                            <div class="text-4xl font-black text-blue-100 leading-none select-none">4</div>
+                            <p class="text-gray-700 font-medium pt-2">Provide info for strategic or non-programmed decisions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quiz Section -->
+    <div class="py-16 bg-white px-4" id="quiz">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-8">Knowledge Check</h2>
+            <div id="quiz-container" class="bg-white rounded-2xl shadow-lg border border-gray-200 overflow-hidden p-8 min-h-[400px]">
+                <!-- Quiz content injected by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-4 text-center">
+        <div class="max-w-4xl mx-auto">
+            <p class="text-xl italic font-serif mb-6 text-gray-300">"The art of communication is the language of leadership."</p>
+            <p class="text-sm font-bold text-gray-500 tracking-widest uppercase">— James Humes</p>
+            <div class="mt-12 text-xs text-gray-700">
+                <p>Engineering Management • Learning Module</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Data for Process
+        const PROCESS_STEPS = [
+            { id: 'sender', label: 'Sender', icon: 'user', desc: 'The person delivering the message to a recipient.' },
+            { id: 'encoding', label: 'Encoding', icon: 'brain', desc: 'The process of turning thoughts into a message that can be communicated.' },
+            { id: 'message', label: 'Message', icon: 'file-text', desc: 'The actual information that the sender is relaying to the receiver.' },
+            { id: 'channel', label: 'Channel', icon: 'radio', desc: 'The transmission or method of delivering the message (e.g., oral, written).' },
+            { id: 'decoding', label: 'Decoding', icon: 'cpu', desc: 'The interpretation of the message performed by the receiver.' },
+            { id: 'receiver', label: 'Receiver', icon: 'ear', desc: 'The person who is getting or receiving the message.' },
+            { id: 'feedback', label: 'Feedback', icon: 'refresh-cw', desc: 'The receiver\'s response to the sender, starting the interaction cycle anew.' }
+        ];
+
+        // Data for Quiz
+        const QUIZ_QUESTIONS = [
+            {
+                question: "Which function of communication is related to clarifying duties and responsibilities?",
+                options: ["Motivation Function", "Control Function", "Emotive Function", "Information Function"],
+                correct: 1
+            },
+            {
+                question: "What refers to the interpretation of the message by the receiver?",
+                options: ["Encoding", "Feedback", "Decoding", "Channeling"],
+                correct: 2
+            },
+            {
+                question: "Semantic barriers relate to:",
+                options: ["Environmental noise", "The meaning expressed in symbols/words", "The sender's personality", "Distance between people"],
+                correct: 1
+            },
+            {
+                question: "An 'Open-Door Policy' is an example of which flow of communication?",
+                options: ["Downward", "Horizontal", "Upward", "Diagonal"],
+                correct: 2
+            }
+        ];
+
+        // --- Initialization ---
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+            initProcessFlow();
+            initQuiz();
+            initMobileMenu();
+        });
+
+        // --- Mobile Menu ---
+        function initMobileMenu() {
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            const links = document.querySelectorAll('.mobile-link');
+
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+                const icon = menu.classList.contains('hidden') ? 'menu' : 'x';
+                btn.innerHTML = `<i data-lucide="${icon}"></i>`;
+                lucide.createIcons();
+            });
+
+            links.forEach(link => {
+                link.addEventListener('click', () => {
+                    menu.classList.add('hidden');
+                    btn.innerHTML = `<i data-lucide="menu"></i>`;
+                    lucide.createIcons();
+                });
+            });
+        }
+
+        // --- Process Flow Logic ---
+        function initProcessFlow() {
+            const container = document.getElementById('process-buttons');
+            let activeId = PROCESS_STEPS[0].id;
+
+            function renderButtons() {
+                container.innerHTML = '';
+                PROCESS_STEPS.forEach((step, index) => {
+                    const isActive = step.id === activeId;
+                    const btn = document.createElement('button');
+                    btn.className = `flex flex-col items-center gap-2 p-3 rounded-xl transition-all duration-300 z-10 w-24 md:w-auto ${isActive ? 'bg-blue-600 text-white shadow-lg scale-110 ring-4 ring-blue-100' : 'bg-gray-50 text-gray-500 hover:bg-gray-100'}`;
+                    btn.onclick = () => updateProcess(step);
+                    
+                    btn.innerHTML = `
+                        <div class="p-3 rounded-full ${isActive ? 'bg-white/20' : 'bg-gray-200'}">
+                            <i data-lucide="${step.icon}" width="24" height="24"></i>
+                        </div>
+                        <span class="text-xs md:text-sm font-semibold">${step.label}</span>
+                    `;
+                    container.appendChild(btn);
+
+                    // Add connector line if not last
+                    if (index < PROCESS_STEPS.length - 1) {
+                        const line = document.createElement('div');
+                        line.className = 'hidden md:block h-0.5 w-8 bg-gray-300';
+                        container.appendChild(line);
+                    }
+                });
+                lucide.createIcons();
+            }
+
+            function updateProcess(step) {
+                activeId = step.id;
+                document.getElementById('process-title').textContent = step.label;
+                document.getElementById('process-desc').textContent = step.desc;
+                renderButtons();
+            }
+
+            renderButtons();
+        }
+
+        // --- Tab Logic ---
+        function switchTab(tab) {
+            const verbalBtn = document.getElementById('tab-verbal');
+            const nonverbalBtn = document.getElementById('tab-nonverbal');
+            const verbalContent = document.getElementById('content-verbal');
+            const nonverbalContent = document.getElementById('content-nonverbal');
+
+            if (tab === 'verbal') {
+                verbalBtn.className = "px-6 py-2 rounded-md text-sm font-bold transition-all bg-white text-blue-600 shadow-sm";
+                nonverbalBtn.className = "px-6 py-2 rounded-md text-sm font-bold transition-all text-gray-500 hover:text-gray-700";
+                verbalContent.classList.remove('hidden');
+                nonverbalContent.classList.add('hidden');
+            } else {
+                verbalBtn.className = "px-6 py-2 rounded-md text-sm font-bold transition-all text-gray-500 hover:text-gray-700";
+                nonverbalBtn.className = "px-6 py-2 rounded-md text-sm font-bold transition-all bg-white text-purple-600 shadow-sm";
+                verbalContent.classList.add('hidden');
+                nonverbalContent.classList.remove('hidden');
+            }
+        }
+
+        // --- Quiz Logic ---
+        let currentQ = 0;
+        let score = 0;
+        let canAnswer = true;
+
+        function initQuiz() {
+            currentQ = 0;
+            score = 0;
+            renderQuestion();
+        }
+
+        function renderQuestion() {
+            const container = document.getElementById('quiz-container');
+            canAnswer = true;
+
+            if (currentQ >= QUIZ_QUESTIONS.length) {
+                // Show Score
+                container.innerHTML = `
+                    <div class="text-center fade-in">
+                        <div class="w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <span class="text-4xl">🏆</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Quiz Completed!</h3>
+                        <p class="text-gray-600 mb-6">You scored ${score} out of ${QUIZ_QUESTIONS.length}</p>
+                        <button onclick="initQuiz()" class="px-6 py-3 bg-blue-600 text-white rounded-lg font-bold hover:bg-blue-700 transition-colors">
+                            Retake Quiz
+                        </button>
+                    </div>
+                `;
+                return;
+            }
+
+            const q = QUIZ_QUESTIONS[currentQ];
+            
+            let optionsHtml = '';
+            q.options.forEach((opt, idx) => {
+                optionsHtml += `
+                    <button id="opt-${idx}" onclick="handleAnswer(${idx})" 
+                        class="w-full text-left p-4 rounded-lg border-2 border-gray-200 hover:border-blue-500 hover:bg-blue-50 text-gray-700 transition-all font-medium bg-white">
+                        ${opt}
+                    </button>
+                `;
+            });
+
+            container.innerHTML = `
+                <div class="fade-in">
+                    <div class="mb-6 flex justify-between items-center text-sm text-gray-500 font-medium">
+                        <span>Question ${currentQ + 1}/${QUIZ_QUESTIONS.length}</span>
+                        <span>Score: ${score}</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-8 min-h-[60px]">${q.question}</h3>
+                    <div class="space-y-3">
+                        ${optionsHtml}
+                    </div>
+                </div>
+            `;
+        }
+
+        function handleAnswer(idx) {
+            if (!canAnswer) return;
+            canAnswer = false;
+
+            const correctIdx = QUIZ_QUESTIONS[currentQ].correct;
+            const selectedBtn = document.getElementById(`opt-${idx}`);
+            const correctBtn = document.getElementById(`opt-${correctIdx}`);
+
+            // Remove hover classes
+            const allBtns = document.querySelectorAll('#quiz-container button');
+            allBtns.forEach(btn => {
+                btn.classList.remove('hover:border-blue-500', 'hover:bg-blue-50');
+                btn.disabled = true;
+            });
+
+            if (idx === correctIdx) {
+                score++;
+                selectedBtn.className = "w-full text-left p-4 rounded-lg border-2 transition-all font-medium bg-green-100 border-green-500 text-green-800";
+            } else {
+                selectedBtn.className = "w-full text-left p-4 rounded-lg border-2 transition-all font-medium bg-red-100 border-red-500 text-red-800";
+                correctBtn.className = "w-full text-left p-4 rounded-lg border-2 transition-all font-medium bg-green-100 border-green-500 text-green-800";
+            }
+
+            setTimeout(() => {
+                currentQ++;
+                renderQuestion();
+            }, 1500);
+        }
+    </script>
+</body>
+</html>
